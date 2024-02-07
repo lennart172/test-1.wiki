@@ -12,8 +12,10 @@
 
 > Es ermöglicht die Zusammenarbeit mit anderen lokalen und standortübergreifenden Partnern als zentrale lokale Plattform zur Nachnutzung und Analyse von Versorgungsdaten an der UMG mit Schnittstellen zu entsprechenden standortübergreifenden Strukturen 
 
-> Forscher*innen erhalten auf dieser lokalen und vernetzten Plattform Lösungen und Services zur Integration von Daten, Analyse und Austausch von Daten, Nachnutzung von Daten und Veröffentlichung von Daten in der medizinischen Forschung
+> Forscher erhalten auf dieser lokalen und vernetzten Plattform Lösungen und Services zur Integration von Daten, Analyse und Austausch von Daten, Nachnutzung von Daten und Veröffentlichung von Daten in der medizinischen Forschung
 
+
+## Infos
 
 
 
