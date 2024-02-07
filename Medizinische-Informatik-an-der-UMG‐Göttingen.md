@@ -1,4 +1,4 @@
-# **Vorstellung des Instituts für Medizinische Informatik**
+## Vorstellung des Instituts für Medizinische Informatik
 
 ### Generell
 > * Erforschung ideenreicher Methoden und Werkzeugen für Zusammenarbeit in der medizinischen Forschung, der lehre und Versorgung 
@@ -11,7 +11,7 @@ Informationstechnologische Voraussetzungen für maßgeschneiderte Therapien scha
 
 ***
 
-# **Chaer**
+## Chaer
 
 ### Womit befassen sie sich?
 > * Kernthema ist die Weiterentwicklung bestehender Therapien, beispielsweise bei koronarer Herzkrankheit, 
