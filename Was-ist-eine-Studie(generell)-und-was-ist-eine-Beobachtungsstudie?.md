@@ -20,10 +20,11 @@
 
 ###  Wie setzt man eine Studie um?
 1. man stellt eine Forschungsfrage
-2. Erstellung eines Fragebogens
-3. Testen von Fragebogen
-4. Teilnehmer für Umfrage finden
-5. Auswertung der Studie
+2. Ethische Genehmigung
+3. Erstellung eines Fragebogens
+4. Testen von Fragebogen
+5. Teilnehmer für Umfrage finden
+6. Auswertung der Studie
 
 
 ###  Bfarm
