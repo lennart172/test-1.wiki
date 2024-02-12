@@ -20,4 +20,8 @@
 > Theresa Bender: Wissenschaftliche Mitarbeiterin (Medizinische Informatikerin)
 * Studium in angewandter Informatik (Themenfeld Medizin Informatik) -> Bachelor- und Masterabschluss
 
+> Henning Dathe: Wissenschaftlicher Mitarbeiter (Medizinische Informatik)
+* Diplom und Dr. rer. nat. in Physik
+* seit 2020 Venia Legendi der Medizinischen Fakultät -> Privatdozent (nur akademische Grade)
+
 
