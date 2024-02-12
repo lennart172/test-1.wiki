@@ -3,6 +3,7 @@
 
 ####  Aufgaben der beiden:
 > Daten von Patienten Z.B aus EKG, Blutdruck aufarbeiten und Rückschlüsse ziehen -> für Krankheiten und Mediziner
+* EKG´s (P,Q,R Zacken)
 
 > Programmierung von Algorithmen für Digitalisierung durch KI--> Erkennung von Krankheiten oder Vorrausschauen 
 
@@ -13,5 +14,10 @@
 > Vorträge über eigene Forschung als auch Austausch mit anderen Wissenschaftlern und Forschern
 
 > Poster-Vorträge
+
+
+#### Beruf: 
+> Theresa Bender: Wissenschaftliche Mitarbeiterin (Medizinische Informatikerin)
+* Studium in angewandter Informatik (Themenfeld Medizin Informatik) -> Bachelor- und Masterabschluss
 
 
