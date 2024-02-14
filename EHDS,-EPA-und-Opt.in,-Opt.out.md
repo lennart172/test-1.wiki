@@ -53,3 +53,38 @@
 * So gewährleistet man eine bessere Versorgung und Koordination der Gesundheitsdienste
 
 
+> ***
+> ***
+> ***
+
+
+### Was ist Opt.in/ Opt.out
+#### Opt.in
+* kommt aus dem englischen "sich für etwas entscheiden"
+* Verfahren, bei dem Internetnutzer explizit ihre Zustimmung zu einer Option erteilen müssen
+
+* Opt-in-Verfahren Beispiele:
+ 
+> Beispiel 1: eine Anmeldung für ein Newsletter -> nach eingabe der Mail-Adresse ein Häkchen setzen zum zustimmen eines Abo's
+
+> Beispiel 2: Cookies akzeptieren oder ablehnen auf bestimmter Website
+
+#### Opt.out
+* aus englischen, "sich gegen etwas zu entscheiden"
+* Opt-Out bezieht sich normalerweise auf die Möglichkeit, sich von etwas abzumelden oder nicht daran teilzunehmen
+* In Bezug auf Datenschutz und Werbung bedeutet Opt.out, dass man die Möglichkeit hat, sich von bestimmten Arten von Datenverarbeitung oder Werbung 
+  abzumelden
+
+### Einführung von Opt.out bei der ePA
+
+#### Opt.out
+* Die Digitalstrategie des Bundesministeriums für Gesundheit umfasst das Opt-Out für die elektronische Patientenakte
+* Es wird den Zugang der Versicherten zur ePA erleichtern. Heute ist eine aktive Registrierung erforderlich. In Zukunft werden die Krankenkassen diese 
+  Verantwortung für Patienten übernehmen
+* Dies spart Zeit und Mühe
+
+### Opt.in und Opt.out für erweiterten Patientenschutz
+
+* Die Plattform MyHealth@EU soll für den Zugang zu Gesundheitsdaten von jedem Land genutzt werden
+* Die Politiker der EU verlangen jedoch eine größere Beteiligung der Patienten bei der Nutzung ihrer Daten durch medizinische Einrichtungen
+* Sie schlagen ein Opt-out-System für die Sekundärnutzung der meisten Gesundheitsdaten vor und verlangen die ausdrückliche Zustimmung des Patienten für die Sekundärnutzung bestimmter sensibler Daten, wie genetischer Daten
