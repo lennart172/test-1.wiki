@@ -12,7 +12,7 @@
 #### Nachteile
 * eingeschränkte Nutzungsmöglichkeiten: man braucht Tablet oder Smartphone um die App zu nutzen
 -> fast keine älteren Personen nutzen ein Smartphone und das noch aktiv 
-* Der datenzugriff ist nicht selektiv möglich. Man kann also nicht entscheiden ob man seine Medizinischen Unterlagen komplett oder gar nicht zur Verfügung stellen möchte
+* Der datenzugriff ist nicht selektiv möglich. Man kann also nur entscheiden, ob man seine Medizinischen Unterlagen komplett oder gar nicht zur Verfügung stellen möchte
 -> Den Zugang auf ein bestimmtes Dokument zu beschränken ist nicht möglich
 * nicht nur Ärzte könne drauf zugreifen, sondern auch Patienten
 
