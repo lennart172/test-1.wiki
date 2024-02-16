@@ -73,7 +73,7 @@
 * aus englischen, "sich gegen etwas zu entscheiden"
 * Opt-Out bezieht sich normalerweise auf die Möglichkeit, sich von etwas abzumelden oder nicht daran teilzunehmen
 * In Bezug auf Datenschutz und Werbung bedeutet Opt.out, dass man die Möglichkeit hat, sich von bestimmten Arten von Datenverarbeitung oder Werbung 
-  abzumelden
+  abzumelden, die ohne eigenes Zutun ansonsten automatisch aktiv sind.
 
 ### Einführung von Opt.out bei der ePA
 
@@ -87,4 +87,4 @@
 
 * Die Plattform MyHealth@EU soll für den Zugang zu Gesundheitsdaten von jedem Land genutzt werden
 * Die Politiker der EU verlangen jedoch eine größere Beteiligung der Patienten bei der Nutzung ihrer Daten durch medizinische Einrichtungen
-* Sie schlagen ein Opt-out-System für die Sekundärnutzung der meisten Gesundheitsdaten vor und verlangen die ausdrückliche Zustimmung des Patienten für die Sekundärnutzung bestimmter sensibler Daten, wie genetischer Daten
+* Sie schlagen ein Opt-out-System für die Sekundärnutzung der meisten Gesundheitsdaten vor und verlangen die ausdrückliche Zustimmung des Patienten nur noch für die Sekundärnutzung bestimmter sensibler Daten, wie genetischer Daten
