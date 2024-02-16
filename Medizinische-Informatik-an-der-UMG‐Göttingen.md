@@ -11,7 +11,7 @@ Informationstechnologische Voraussetzungen für maßgeschneiderte Therapien scha
 
 ***
 
-## Chaer
+## CAEHR
 
 ### Womit befassen sie sich?
 > * Kernthema ist die Weiterentwicklung bestehender Therapien, beispielsweise bei koronarer Herzkrankheit, 
